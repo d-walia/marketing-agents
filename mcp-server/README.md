@@ -22,10 +22,8 @@ product. It can distribute methodology. These skills *are* the product.
 Three skills: `competitive-intel-researcher`, `meeting-transcriber`,
 `live-meeting-transcriber`.
 
-**Two skills are deliberately excluded.** `seo-performance-monitor` stays
-private for client work. `avowed.ai` is the paid product and lives in
-its own private repo — publishing it here would give away the skill, its four
-subagents, and its config for free. Both exclusions live in `INCLUDE` at the
+**One skill is deliberately excluded.** `seo-performance-monitor` stays
+private for client work. The exclusion lives in `INCLUDE` at the
 top of [`scripts/bundle.mjs`](scripts/bundle.mjs).
 
 ## What this can and can't carry
