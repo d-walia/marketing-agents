@@ -16,12 +16,8 @@ import { fileURLToPath } from "node:url";
 const HERE = dirname(fileURLToPath(import.meta.url));
 const REPO = join(HERE, "..", "..");
 
-// Two deliberate exclusions:
+// One deliberate exclusion:
 //   seo-performance-monitor — stays private for client work.
-//   avowed.ai        — it is the paid product now, and lives in the
-//                             private d-walia/avowed.ai repo. Do not
-//                             re-add it: listing it here would republish the
-//                             skill, its subagents, and its config for free.
 const INCLUDE = [
   "competitive-intel-researcher",
   "meeting-transcriber",
